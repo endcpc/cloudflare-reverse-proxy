@@ -1,0 +1,13 @@
+{
+  "name": "reverse-proxy",
+  "version": "1.0.0",
+  "description": "Cloudflare reverse proxy",
+  "main": "_worker.js",
+  "scripts": {
+    "build": "wrangler build",
+    "test": "echo 'Testing reverse proxy...'",
+    "start": "wrangler dev"
+  },
+  "keywords": [],
+ 
+
